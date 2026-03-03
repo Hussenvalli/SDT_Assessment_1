@@ -1,0 +1,9 @@
+com\mashreq\audit\config\AuditAutoConfiguration.class
+com\mashreq\audit\factory\DefaultAuditEventFactory.class
+com\mashreq\audit\annotation\Auditable.class
+com\mashreq\audit\config\AuditProperties.class
+com\mashreq\audit\factory\AuditEventFactory.class
+com\mashreq\audit\client\AuditEventPublisher.class
+com\mashreq\audit\client\AuditClient.class
+com\mashreq\audit\aspect\AuditAspect.class
+com\mashreq\audit\model\AuditEvent.class

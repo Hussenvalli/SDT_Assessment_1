@@ -1,0 +1,9 @@
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\aspect\AuditAspect.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\client\AuditEventPublisher.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\model\AuditEvent.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\config\AuditAutoConfiguration.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\factory\DefaultAuditEventFactory.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\factory\AuditEventFactory.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\annotation\Auditable.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\client\AuditClient.java
+C:\Users\valli\Downloads\mashreq-assessment\mashreq-assessment\audit-library\src\main\java\com\mashreq\audit\config\AuditProperties.java

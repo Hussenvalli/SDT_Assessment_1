@@ -1,0 +1,7 @@
+com\mashreq\audit\factory\DefaultAuditEventFactoryTest.class
+com\mashreq\audit\aspect\AuditAspectUnitTest.class
+com\mashreq\audit\AuditAspectTest.class
+com\mashreq\audit\aspect\AuditAspectUnitTest$TestTarget.class
+com\mashreq\audit\client\AuditClientTest.class
+com\mashreq\audit\AuditAspectTest$TestService.class
+com\mashreq\audit\AuditAspectTest$TestConfig.class
